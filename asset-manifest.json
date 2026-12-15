@@ -1,0 +1,11 @@
+{
+  "files": {
+    "main.css": "./static/css/main.1bdf2722.chunk.css",
+    "main.js": "./static/js/main.72ec5f5b.chunk.js",
+    "runtime~main.js": "./static/js/runtime~main.d653cc00.js",
+    "static/js/2.18993764.chunk.js": "./static/js/2.18993764.chunk.js",
+    "index.html": "./index.html",
+    "precache-manifest.f8d2d454278ee8846fe5eead87564fc4.js": "./precache-manifest.f8d2d454278ee8846fe5eead87564fc4.js",
+    "service-worker.js": "./service-worker.js"
+  }
+}
